@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio DOM</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+
+<div class="container mt-3">
+    <h1 class="text-center">Formulario de Registro</h1>
+    
+    <form id="miFormulario">
+        <div class="mb-3">
+            <label for="nameIpt" class="form-label">Nombre:</label>
+            <input id="nameIpt" type="text" class="form-control form-control-sm">
+        </div>
+        <div class="mb-3">
+            <label for="emailIpt" class="form-label">Email:</label>
+            <input id="emailIpt" type="email" class="form-control form-control-sm">
+        </div>
+        <div class="mb-3">
+            <label for="ageIpt" class="form-label">Edad:</label>
+            <input id="ageIpt" type="number" class="form-control form-control-sm">
+        </div>
+        
+        <button id="formBtn" type="button" class="btn btn-primary btn-sm">Mostrar</button>
+        <button id="clearBtn" type="button" class="btn btn-secondary btn-sm">Limpiar</button>
+    </form>
+
+    <div id="feedbackAlert" class="alert alert-danger mt-3" style="display: none;"></div>
+</div>
+
+<script src="main.js"></script>
+</body>
+</html>
+
